@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi UKP Tingkat B - FISSINDO",
+  "description": "Aplikasi Computer Based Test (CBT) Simulasi Ujian Kompetensi Pajak (UKP) Tingkat B dengan 100 soal, timer 180 menit, navigasi soal, mode latihan, dan analisis hasil per mata ujian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
